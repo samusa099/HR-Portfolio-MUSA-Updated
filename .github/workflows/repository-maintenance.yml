@@ -27,7 +27,7 @@ jobs:
           fi
       - name: Pull Request Package Labeler
         if: steps.workspace.outputs.available == 'true'
-        uses: csi-lk/package-labeler@f889015c33daa43c2b6d4c5aad5893a794f242af # v1.0.1
+        uses: csi-lk/package-labeler@da5eb938ee4651e0a54e61b3b681084142c2c9ba # v1.0.1
         with:
           repo-token: ${{ secrets.GITHUB_TOKEN }}
   todo-tracker:
